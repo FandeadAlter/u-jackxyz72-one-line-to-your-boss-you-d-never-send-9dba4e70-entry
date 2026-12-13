@@ -16,7 +16,7 @@ concepts considered, their scores, and why this one beat the runner-up.
 ## Run it
 
 ```sh
-python3 line.py
+python3 main.py
 ```
 
 Prints the line from `line.txt` and verifies it is a single line within
